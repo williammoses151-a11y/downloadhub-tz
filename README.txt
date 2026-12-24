@@ -1,17 +1,18 @@
-DOWNLOADHUB TZ — STARTER WEBSITE
+DOWNLOADHUB TZ — WEBSITE PACKAGE
+Contains index.html, privacy.html and terms.html.
+Homepage: 12 categories and 36 curated third-party resource links, search, category filters, sorting, guides and ad placeholder.
 
-Files:
-- index.html: responsive website homepage with search and category filters
-- privacy.html: privacy policy starter page (must be completed before launch)
+PUBLISH:
+1. Extract this ZIP.
+2. Upload the extracted index.html, privacy.html and terms.html to the ROOT of your GitHub repository.
+3. Replace existing index.html and privacy.html, add terms.html, then commit.
+4. Wait for GitHub Pages to deploy and refresh your website.
 
-How to preview:
-1. Extract the ZIP.
-2. Open index.html in a browser.
-
-Important:
-- This is a website starter, not a live/published website.
-- Replace placeholder contact details and add your own original descriptions.
-- Only list files you own or are licensed/authorised to distribute.
-- Current cards mostly link to official third-party download/library pages.
-- No AdSense account or ad code is included. Apply only after the site has substantial original value and meets current Google policies.
-- Free hosting options include GitHub Pages or Blogger, but publishing requires account setup.
+BEFORE LAUNCH:
+- Replace YOUR-EMAIL@example.com in index.html with an email address you control.
+- Add that contact email to privacy.html and terms.html.
+- Check external provider prices, availability and licenses.
+- The site links to official providers; it does not host their files.
+- The ad area is a placeholder, not an active ad.
+- Confirm your hosting provider permits your intended commercial and advertising use.
+- This package does not guarantee traffic, search rankings, ad approval or income.
