@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover trusted free apps, software, learning resources, PDFs, creative tools and useful websites on DownloadHub TZ.">
+  <meta name="keywords" content="free apps, free software, PDF tools, learning resources, productivity tools, DownloadHub TZ">
+  <meta name="author" content="DownloadHub TZ">
+  <meta name="theme-color" content="#101827">
+  <title>DownloadHub TZ — Discover Useful Digital Resources</title>
+  <style>
+    :root{--bg:#f5f7fb;--ink:#172033;--muted:#667085;--navy:#101827;--blue:#3867f5;--line:#e6eaf1;--white:#fff;--green:#0c9b72}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:white;padding:18px 0}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .brand{font-size:1.35rem;font-weight:800;letter-spacing:-.5px;text-decoration:none}.brand span{color:#75a0ff}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#dce5f7;text-decoration:none;font-size:.94rem}nav a:hover{color:white}
+    .hero{background:linear-gradient(125deg,#101827,#203c78);color:white;padding:65px 0 58px}
+    .hero h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.12;max-width:720px;margin:0 0 15px;letter-spacing:-1px}
+    .hero p{max-width:650px;color:#d8e2f7;margin:0 0 25px}
+    .search{display:flex;max-width:680px;background:white;border-radius:12px;padding:6px;gap:6px}
+    .search input{min-width:0;flex:1;border:0;padding:13px 14px;font-size:1rem;outline:none;border-radius:8px}
+    .search button{border:0;background:var(--blue);color:white;padding:0 22px;border-radius:9px;font-weight:700;cursor:pointer}
+    .trust{font-size:.88rem;color:#c7d4ef;margin-top:14px}
+    main{padding:36px 0 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:0 0 18px}
+    h2{font-size:1.55rem;margin:0;letter-spacing:-.4px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:.94rem}
+    .filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 22px}
+    .filter{border:1px solid var(--line);background:white;color:#344054;border-radius:30px;padding:8px 14px;cursor:pointer}
+    .filter.active,.filter:hover{background:var(--navy);color:white;border-color:var(--navy)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+    .item{background:white;border:1px solid var(--line);border-radius:15px;padding:19px;display:flex;flex-direction:column;min-height:220px;box-shadow:0 3px 12px rgba(16,24,40,.035)}
+    .item-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .symbol{width:43px;height:43px;border-radius:12px;background:#edf2ff;display:grid;place-items:center;font-size:1.35rem;flex-shrink:0}
+    .item h3{font-size:1.08rem;margin:0}.category{font-size:.78rem;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+    .item p{color:var(--muted);font-size:.92rem;margin:7px 0 18px;flex:1}
+    .visit{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#eef2ff;color:#234bd1;padding:9px 13px;border-radius:9px;font-weight:700;font-size:.9rem}
+    .visit:hover{background:#dfe7ff}.adbox{margin:30px 0;background:#fff;border:1px dashed #c7cedb;border-radius:13px;text-align:center;padding:22px;color:#8992a3;font-size:.85rem}
+    .note{background:#eaf7f2;border:1px solid #ccebdd;color:#176b50;padding:16px 18px;border-radius:12px;margin:30px 0;font-size:.93rem}
+    .guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+    .guide{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.guide h3{margin:0 0 7px;font-size:1.05rem}.guide p{margin:0;color:var(--muted);font-size:.92rem}
+    footer{background:var(--navy);color:#dce5f7;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    footer p{color:#aebbd2;font-size:.9rem;margin:8px 0}footer a{color:#dce5f7;text-decoration:none;margin-right:14px;font-size:.9rem}
+    .empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:white;border-radius:12px}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.grid,.guides{grid-template-columns:1fr}.hero{padding:48px 0}.search button{padding:0 14px}nav{gap:12px}.section-head{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#"><span>Download</span>Hub TZ</a>
+    <nav aria-label="Main navigation">
+      <a href="#resources">Resources</a><a href="#guides">Guides</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Find useful digital resources, all in one place.</h1>
+    <p>Explore trusted apps, software, learning platforms and creative tools. We help you find useful resources and link you to their official websites.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search apps, tools, learning resources..." aria-label="Search resources">
+      <button type="submit">Search</button>
+    </form>
+    <div class="trust">Free resource directory · Official links · Useful for learners and creators worldwide</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="resources">
+    <div class="section-head">
+      <div><h2>Explore resources</h2><p>Choose a category or search for something specific.</p></div>
+    </div>
+    <div class="filters" id="filters" aria-label="Resource categories">
+      <button class="filter active" data-category="All">All resources</button>
+      <button class="filter" data-category="Apps">Apps</button>
+      <button class="filter" data-category="Software">Software</button>
+      <button class="filter" data-category="PDF & Books">PDF & Books</button>
+      <button class="filter" data-category="Learning">Learning</button>
+      <button class="filter" data-category="Design">Design</button>
+      <button class="filter" data-category="Music & Media">Music & Media</button>
+      <button class="filter" data-category="Productivity">Productivity</button>
+    </div>
+
+    <div class="grid" id="resourceGrid">
+      <article class="item" data-category="Software" data-search="libreoffice office documents spreadsheet presentations free">
+        <div class="item-top"><div class="symbol">📝</div><div><div class="category">Software</div><h3>LibreOffice</h3></div></div>
+        <p>A free office suite for documents, spreadsheets and presentations.</p><a class="visit" href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+      <article class="item" data-category="Software" data-search="vlc media player video audio open source">
+        <div class="item-top"><div class="symbol">▶️</div><div><div class="category">Software</div><h3>VLC Media Player</h3></div></div>
+        <p>Play many audio and video formats with this free media player.</p><a class="visit" href="https://www.videolan.org/vlc/" target="_blank" rel="noopener noreferrer">Official website ↗</a>
+      </article>
+      <article class="item" data-category="Software" data-search="gimp photo image editor graphics">
+        <div class="item-top"><div class="symbol">🎨</div><div><div class="category">Software</div><h3>GIMP</h3></div></div>
+        <p>A powerful free image editor for photo retouching and graphic work.</p><a class="visit" href="https://www.gimp.org/downloads/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+      <article class="item" data-category="Apps" data-search="signal private messaging app android ios desktop">
+        <div class="item-top"><div class="symbol">💬</div><div><div class="category">Apps</div><h3>Signal</h3></div></div>
+        <p>A privacy-focused messaging app with voice and video calls.</p><a class="visit" href="https://signal.org/download/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+      <article class="item" data-category="Apps" data-search="mozilla firefox browser android windows privacy">
+        <div class="item-top"><div class="symbol">🦊</div><div><div class="category">Apps</div><h3>Mozilla Firefox</h3></div></div>
+        <p>A web browser with privacy features and versions for multiple devices.</p><a class="visit" href="https://www.mozilla.org/firefox/new/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+      <article class="item" data-category="PDF & Books" data-search="project gutenberg free ebooks public domain books">
+        <div class="item-top"><div class="symbol">📚</div><div><div class="category">PDF & Books</div><h3>Project Gutenberg</h3></div></div>
+        <p>Read or download thousands of free public-domain eBooks.</p><a class="visit" href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer">Browse books ↗</a>
+      </article>
+      <article class="item" data-category="PDF & Books" data-search="openstax free textbooks education science mathematics">
+        <div class="item-top"><div class="symbol">📖</div><div><div class="category">PDF & Books</div><h3>OpenStax</h3></div></div>
+        <p>Free, openly licensed textbooks for many school and college subjects.</p><a class="visit" href="https://openstax.org/subjects" target="_blank" rel="noopener noreferrer">Explore textbooks ↗</a>
+      </article>
+      <article class="item" data-category="PDF & Books" data-search="DOAJ open access journals research articles">
+        <div class="item-top"><div class="symbol">🔎</div><div><div class="category">PDF & Books</div><h3>DOAJ</h3></div></div>
+        <p>Find open-access academic journals and research articles.</p><a class="visit" href="https://doaj.org/" target="_blank" rel="noopener noreferrer">Browse journals ↗</a>
+      </article>
+      <article class="item" data-category="Learning" data-search="Khan Academy free online learning maths science">
+        <div class="item-top"><div class="symbol">🎓</div><div><div class="category">Learning</div><h3>Khan Academy</h3></div></div>
+        <p>Free lessons and practice in mathematics, science and other subjects.</p><a class="visit" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Start learning ↗</a>
+      </article>
+      <article class="item" data-category="Learning" data-search="freeCodeCamp coding programming web development courses">
+        <div class="item-top"><div class="symbol">💻</div><div><div class="category">Learning</div><h3>freeCodeCamp</h3></div></div>
+        <p>Learn coding and web development through free interactive lessons.</p><a class="visit" href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener noreferrer">Learn to code ↗</a>
+      </article>
+      <article class="item" data-category="Learning" data-search="MIT OpenCourseWare free university courses">
+        <div class="item-top"><div class="symbol">🏛️</div><div><div class="category">Learning</div><h3>MIT OpenCourseWare</h3></div></div>
+        <p>Access learning materials from a wide range of MIT courses.</p><a class="visit" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Explore courses ↗</a>
+      </article>
+      <article class="item" data-category="Design" data-search="Canva design presentations posters social media">
+        <div class="item-top"><div class="symbol">🖼️</div><div><div class="category">Design</div><h3>Canva</h3></div></div>
+        <p>Create presentations, posters and social media designs using free and paid features.</p><a class="visit" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Open Canva ↗</a>
+      </article>
+      <article class="item" data-category="Design" data-search="Unsplash free photos images license">
+        <div class="item-top"><div class="symbol">📷</div><div><div class="category">Design</div><h3>Unsplash</h3></div></div>
+        <p>Discover photography for creative projects; check the license before reuse.</p><a class="visit" href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Browse photos ↗</a>
+      </article>
+      <article class="item" data-category="Music & Media" data-search="Free Music Archive music tracks licenses">
+        <div class="item-top"><div class="symbol">🎵</div><div><div class="category">Music & Media</div><h3>Free Music Archive</h3></div></div>
+        <p>Explore music shared by artists; review each track's usage license.</p><a class="visit" href="https://freemusicarchive.org/" target="_blank" rel="noopener noreferrer">Explore music ↗</a>
+      </article>
+      <article class="item" data-category="Productivity" data-search="Notion notes tasks project management productivity">
+        <div class="item-top"><div class="symbol">📋</div><div><div class="category">Productivity</div><h3>Notion</h3></div></div>
+        <p>Organize notes, tasks and projects in one flexible workspace.</p><a class="visit" href="https://www.notion.com/" target="_blank" rel="noopener noreferrer">Visit Notion ↗</a>
+      </article>
+      <article class="item" data-category="Productivity" data-search="Google Drive cloud storage documents files">
+        <div class="item-top"><div class="symbol">☁️</div><div><div class="category">Productivity</div><h3>Google Drive</h3></div></div>
+        <p>Store files online and work with documents and spreadsheets.</p><a class="visit" href="https://www.google.com/drive/" target="_blank" rel="noopener noreferrer">Open Drive ↗</a>
+      </article>
+      <article class="item" data-category="Software" data-search="7zip file archiver compression">
+        <div class="item-top"><div class="symbol">🗜️</div><div><div class="category">Software</div><h3>7-Zip</h3></div></div>
+        <p>A free file archiver for compressing and extracting files.</p><a class="visit" href="https://www.7-zip.org/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+      <article class="item" data-category="Apps" data-search="Audacity audio recording editing software">
+        <div class="item-top"><div class="symbol">🎙️</div><div><div class="category">Apps</div><h3>Audacity</h3></div></div>
+        <p>Record and edit audio with this free, open-source application.</p><a class="visit" href="https://www.audacityteam.org/download/" target="_blank" rel="noopener noreferrer">Official download ↗</a>
+      </article>
+    </div>
+    <div class="adbox">Advertisement space — add approved ad code here only after your ad network approves the site.</div>
+  </section>
+
+  <div class="note"><strong>Download safely:</strong> DownloadHub TZ links to third-party resources. Always use the official provider website, review its terms and check the license before downloading or reusing files.</div>
+
+  <section id="guides">
+    <div class="section-head"><div><h2>Helpful guides</h2><p>Practical articles will help visitors discover and use digital tools.</p></div></div>
+    <div class="guides">
+      <article class="guide"><h3>How to choose safe software downloads</h3><p>Use official websites, check the publisher, avoid suspicious installers and keep your device updated.</p></article>
+      <article class="guide"><h3>Free alternatives to popular paid tools</h3><p>Compare features, device support and limitations before choosing a free alternative.</p></article>
+      <article class="guide"><h3>Useful digital tools for students</h3><p>Explore note-taking, research, document and learning tools that can support your studies.</p></article>
+      <article class="guide"><h3>How to protect your files online</h3><p>Use strong passwords, trusted cloud services and backups for important documents.</p></article>
+    </div>
+  </section>
+
+  <section id="about" style="margin-top:38px">
+    <h2>About DownloadHub TZ</h2>
+    <p style="color:var(--muted);max-width:780px">DownloadHub TZ is a digital resource directory created to help people discover useful apps, software, books, learning platforms and productivity tools. We aim to make discovery simple while directing visitors to official sources.</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div><strong>DownloadHub TZ</strong><p>Discover useful digital resources.</p><p>© <span id="year"></span> DownloadHub TZ. All rights reserved.</p></div>
+    <div><a href="privacy.html">Privacy Policy</a><a href="mailto:downloadhubtz@gmail.com">Contact</a></div>
+  </div>
+</footer>
+<script>
+  const cards = [...document.querySelectorAll('.item')];
+  const buttons = [...document.querySelectorAll('.filter')];
+  const searchInput = document.getElementById('searchInput');
+  let activeCategory = 'All';
+  function updateResources() {
+    const term = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const matchesCategory = activeCategory === 'All' || card.dataset.category === activeCategory;
+      const haystack = (card.innerText + ' ' + card.dataset.search).toLowerCase();
+      const matchesSearch = !term || haystack.includes(term);
+      const show = matchesCategory && matchesSearch;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    let empty = document.getElementById('emptyMessage');
+    if (!visible && !empty) {
+      empty = document.createElement('div');
+      empty.id = 'emptyMessage';
+      empty.className = 'empty';
+      empty.textContent = 'No matching resources found. Try another search.';
+      document.getElementById('resourceGrid').appendChild(empty);
+    } else if (visible && empty) empty.remove();
+  }
+  buttons.forEach(button => button.addEventListener('click', () => {
+    activeCategory = button.dataset.category;
+    buttons.forEach(b => b.classList.toggle('active', b === button));
+    updateResources();
+  }));
+  document.getElementById('searchForm').addEventListener('submit', event => {
+    event.preventDefault();
+    updateResources();
+    document.getElementById('resources').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', updateResources);
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
